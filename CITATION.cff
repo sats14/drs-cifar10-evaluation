@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the associated manuscript."
+title: "An Empirical Evaluation of Diffusion-Purified Randomized Smoothing on CIFAR-10"
+authors:
+  - family-names: "<FAMILY NAME>"
+    given-names: "<GIVEN NAME>"
+    orcid: "<ORCID>"
+repository-code: "<REPOSITORY URL>"
+license: MIT
