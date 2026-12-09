@@ -1,0 +1,17 @@
+method,metric,mean,std,seed1
+Standard RS,a(0.00),0.804,0,0.804
+Standard RS,a(0.25),0.422,0,0.422
+Standard RS,a(0.50),0.0,0,0.0
+Standard RS,a(0.75),0.0,0,0.0
+Standard RS,a(1.00),0.0,0,0.0
+Standard RS,ACR,0.17587399999999997,0,0.17587399999999997
+Standard RS,abstention rate,0.096,0,0.096
+Purified A,a(0.00),0.866,0,0.866
+Purified A,a(0.25),0.584,0,0.584
+Purified A,a(0.50),0.0,0,0.0
+Purified A,a(0.75),0.0,0,0.0
+Purified A,a(1.00),0.0,0,0.0
+Purified A,ACR,0.21167479999999994,0,0.21167479999999994
+Purified A,abstention rate,0.056,0,0.056
+
+"R_max (N=1000, alpha=0.001)",0.29559151377369736

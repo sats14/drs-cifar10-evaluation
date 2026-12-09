@@ -5,5 +5,5 @@ authors:
   - family-names: "<FAMILY NAME>"
     given-names: "<GIVEN NAME>"
     orcid: "<ORCID>"
-repository-code: "<REPOSITORY URL>"
+repository-code: "https://github.com/sats14/drs-cifar10-evaluation"
 license: MIT

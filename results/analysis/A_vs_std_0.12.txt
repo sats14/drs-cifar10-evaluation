@@ -1,0 +1,8 @@
+Paired McNemar test (Standard RS vs Diffusion-Purified), pooled over seeds
+  r=0.00  std-only correct=11  purified-only correct=42  p=2.25e-05
+  r=0.25  std-only correct=10  purified-only correct=91  p=1.7e-17
+  r=0.50  std-only correct=0  purified-only correct=0  p=1
+  r=0.75  std-only correct=0  purified-only correct=0  p=1
+  r=1.00  std-only correct=0  purified-only correct=0  p=1
+  paired bootstrap, ACR difference (Purified A - Standard RS): 0.0358  95% CI [0.0296, 0.0420]  (500 distinct images)
+  paired bootstrap, a(0) difference (Purified A - Standard RS): 0.0620  95% CI [0.0340, 0.0900]  (500 distinct images)

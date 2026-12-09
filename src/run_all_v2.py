@@ -47,7 +47,7 @@ class Wrap(nn.Module):                      # classifier taking images in [0, 1]
     def forward(self, x): return self.m((x - self.mu) / self.sd)
 
 def resnet20(pretrained):
-    return Wrap(torch.hub.load('chenyaofo/pytorch-cifar-models', 'cifar10_resnet20', pretrained=pretrained)).to(dev)
+    return Wrap(torch.hub.load('chenyaofo/pytorch-cifar-models', 'cifar10_resnet20', pretrained=pretrained, trust_repo=True)).to(dev)
 
 unet = UNet2DModel.from_pretrained('google/ddpm-cifar10-32').to(dev).eval()
 for p in unet.parameters(): p.requires_grad_(False)
@@ -211,7 +211,7 @@ def stage_ft(a):
 def stage_clean(a):
     base = resnet20(True).eval()
     rows = [['-', '-', 'pretrained clean ResNet-20', '-', f'{acc(base):.4f}']]
-    var = [['sigma', 'ftseed', 'model_trained_on', 'evaluated_on', 'single_noisy_draw_test_acc']]
+    var = [['sigma', 'ftseed', 'model_trained_on', 'evaluated_on', 'mean_of_2_noise_draws_test_acc']]
     for ft in range(a.ftseeds):
         for s in SIGMAS:
             for mn in ('std', 'purA', 'purC'):

@@ -1,0 +1,17 @@
+method,metric,mean,std,seed1
+Purified A,a(0.00),0.652,0,0.652
+Purified A,a(0.25),0.532,0,0.532
+Purified A,a(0.50),0.42,0,0.42
+Purified A,a(0.75),0.314,0,0.314
+Purified A,a(1.00),0.202,0,0.202
+Purified A,ACR,0.45766819999999997,0,0.45766819999999997
+Purified A,abstention rate,0.236,0,0.236
+Purified C,a(0.00),0.562,0,0.562
+Purified C,a(0.25),0.442,0,0.442
+Purified C,a(0.50),0.334,0,0.334
+Purified C,a(0.75),0.236,0,0.236
+Purified C,a(1.00),0.154,0,0.154
+Purified C,ACR,0.36594399999999994,0,0.36594399999999994
+Purified C,abstention rate,0.248,0,0.248
+
+"R_max (N=1000, alpha=0.001)",1.2316313073904057
